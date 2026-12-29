@@ -9,7 +9,6 @@ cask "mitmproxy"
 cask "google-chrome"
 cask "firefox"
 cask "brave-browser"
-cask "arc"
 
 # text editors
 cask "sublime-text" 
