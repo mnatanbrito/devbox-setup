@@ -27,7 +27,6 @@ My default OS is Mac OS.
 |------|-------------|
 | [Chrome](https://www.google.com/intl/en_ca/chrome/) | Google's web browser |
 | [Firefox](https://www.mozilla.org/en-CA/firefox/new/) | Mozilla's open-source browser |
-| [Arc](https://arc.net/) | Chromium-based browser by The Browser Company |
 | [Brave](https://brave.com/) | Privacy-focused Chromium browser |
 
 ## 📦 Package Manager
